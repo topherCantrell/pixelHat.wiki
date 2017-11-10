@@ -5,6 +5,8 @@
   - Make the top foam plate
   - Make the brim foam ring
 
+----
+
 ## The Processors
   - Remove the 2 resistors from each board
   - Solder-bridge all of them
